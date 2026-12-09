@@ -12,11 +12,11 @@
   </p>
 
   <p>
-    <a href="https://www.linkedin.com/in/YOUR-USERNAME/">
+    <a href="https://www.linkedin.com/in/renato-assis-23877437b/">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="mailto:YOUR-EMAIL@example.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <a href="mailto:renato.assis22@outlook.com">
+      <img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email"/>
     </a>
     <a href="https://github.com/Rnt-assis">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -31,10 +31,8 @@
 
 <ul>
   <li>🔄 I come from <b>logistics</b> and <b>hospitality</b>, and I'm moving into tech, bringing a hands-on view of real day-to-day operations.</li>
-  <li>🎓 Currently studying <b>Information Systems</b> at UNINTER, after completing part of a <b>Data Science</b> technology degree.</li>
+  <li>🎓 Currently studying <b>Information Systems</b> at UNINTER.</li>
   <li>📊 Learning <b>SQL (PostgreSQL)</b> and <b>Python for data</b>, always practice first, theory second.</li>
-  <li>🐧 In my free time I'm building a <b>homelab</b> on Arch Linux and experimenting with local LLMs.</li>
-  <li>🌱 My approach: <b>get 1% better every day</b>. Start with a minimum viable version and keep improving.</li>
 </ul>
 
 <h2>⭐ Main Skills</h2>
@@ -89,59 +87,23 @@
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby"/>
 </p>
 
-<h3>🚚 Business Insight</h3>
-<p>Background in logistics and operations: I turn real day-to-day problems into system requirements.</p>
-
-<h2>🚀 Projects</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Description</th>
-      <th>Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/Rnt-assis/life-data-mvp"><b>Radar</b></a></td>
-      <td>Minimalist desktop app that brings tasks, goals, calendar and personal records together in one place (a <i>Life OS</i> concept). v0.2.0 builds successfully; v0.3.0 is in progress.</td>
-      <td>
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
-        <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white" alt="Tauri"/>
-      </td>
-    </tr>
-    <tr>
-      <td><b>Checklist Monitor</b></td>
-      <td>Web app to track, on a single screen, the status of truck-and-trailer inspection checklists that are currently spread across several risk-management portals. Born from a real operational problem.</td>
-      <td><img src="https://img.shields.io/badge/Status-Planning-lightgrey?style=flat-square" alt="Planning"/></td>
-    </tr>
-    <tr>
-      <td><b>Nexus Lab</b></td>
-      <td>Two-machine homelab: a Windows desktop serving files and running local LLMs with Ollama, and a ThinkPad on Arch Linux + Hyprland as the work terminal.</td>
-      <td>
-        <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux"/>
-        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-      </td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Rnt-assis/Studies"><b>Studies</b></a></td>
-      <td>My study notes and exercises: SQL with the DVD Rental database (joins, subqueries, indexes, <code>EXPLAIN</code>) and Python.</td>
-      <td>
-        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
 <h2>📈 GitHub Stats</h2>
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Rnt-assis&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rnt-assis&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
-</div>
-
+ 
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://github.com/Rnt-assis">
+        <img width="400" src="https://github-readme-stats.vercel.app/api?username=Rnt-assis&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;cache_seconds=86400" alt="GitHub stats"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Rnt-assis?tab=repositories">
+        <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rnt-assis&amp;layout=compact&amp;hide_border=true&amp;theme=transparent&amp;cache_seconds=86400" alt="Top languages"/>
+      </a>
+    </td>
+  </tr>
+</table>
+ 
 <hr/>
-
+ 
 <p align="center"><i>"Done is better than perfect, as long as it gets a little better every day."</i></p>
