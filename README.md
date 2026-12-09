@@ -1,6 +1,8 @@
 ## Hi there 👋
 
-<!--
+	https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white
+
+<!--  
 **Rnt-assis/Rnt-assis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
