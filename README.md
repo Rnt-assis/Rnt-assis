@@ -30,7 +30,15 @@
 
 <h2>GitHub Stats</h2>
 
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Rnt-assis;show_icons=true;hide_border=true" alt="GitHub stats"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rnt-assis&amp;layout=compact&amp;hide_border=true" alt="Top languages"/>
-</p>
+<div align="center">
+  <img
+    height="150"
+    src="https://github-readme-stats.vercel.app/api?username=Rnt-assis&amp;show_icons=true&amp;hide_border=true"
+    alt="GitHub stats"
+  />
+  <img
+    height="150"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rnt-assis&amp;layout=compact&amp;hide_border=true"
+    alt="Top languages"
+  />
+</div>
